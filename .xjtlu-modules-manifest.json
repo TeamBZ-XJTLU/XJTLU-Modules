@@ -1,6 +1,6 @@
 {
   "base_url": "https://modules.xjtlu.edu.cn",
-  "department_count": 81,
+  "department_count": 82,
   "error_count": 0,
   "errors": [],
   "generated_paths": [
@@ -878,6 +878,7 @@
     "ENT|EEH - Entrepreneurship/HXA409TC.json",
     "ENT|EEH - Entrepreneurship/HXA410TC.json",
     "ENT|EEH - Entrepreneurship/HXA411TC.json",
+    "FIN|FIN -",
     "FIN|FIN - Finance",
     "FIN|FIN - Finance/FIN001.json",
     "FIN|FIN - Finance/FIN002.json",
@@ -887,6 +888,7 @@
     "FIN|FIN - Finance/FIN103.json",
     "FIN|FIN - Finance/FIN104.json",
     "FIN|FIN - Finance/FIN105.json",
+    "FIN|FIN - Finance/FIN106.json",
     "FIN|FIN - Finance/FIN201.json",
     "FIN|FIN - Finance/FIN202.json",
     "FIN|FIN - Finance/FIN204.json",
@@ -924,6 +926,52 @@
     "FIN|FIN - Finance/FIN431.json",
     "FIN|FIN - Finance/FIN432.json",
     "FIN|FIN - Finance/FIN433.json",
+    "FIN|FIN -/FIN001.json",
+    "FIN|FIN -/FIN002.json",
+    "FIN|FIN -/FIN003.json",
+    "FIN|FIN -/FIN101.json",
+    "FIN|FIN -/FIN102.json",
+    "FIN|FIN -/FIN103.json",
+    "FIN|FIN -/FIN104.json",
+    "FIN|FIN -/FIN105.json",
+    "FIN|FIN -/FIN106.json",
+    "FIN|FIN -/FIN201.json",
+    "FIN|FIN -/FIN202.json",
+    "FIN|FIN -/FIN204.json",
+    "FIN|FIN -/FIN206.json",
+    "FIN|FIN -/FIN208.json",
+    "FIN|FIN -/FIN209.json",
+    "FIN|FIN -/FIN301.json",
+    "FIN|FIN -/FIN302.json",
+    "FIN|FIN -/FIN303.json",
+    "FIN|FIN -/FIN305.json",
+    "FIN|FIN -/FIN307.json",
+    "FIN|FIN -/FIN309.json",
+    "FIN|FIN -/FIN401.json",
+    "FIN|FIN -/FIN402.json",
+    "FIN|FIN -/FIN403.json",
+    "FIN|FIN -/FIN404.json",
+    "FIN|FIN -/FIN405.json",
+    "FIN|FIN -/FIN406.json",
+    "FIN|FIN -/FIN408.json",
+    "FIN|FIN -/FIN409.json",
+    "FIN|FIN -/FIN410.json",
+    "FIN|FIN -/FIN411.json",
+    "FIN|FIN -/FIN412.json",
+    "FIN|FIN -/FIN413.json",
+    "FIN|FIN -/FIN414.json",
+    "FIN|FIN -/FIN415.json",
+    "FIN|FIN -/FIN416.json",
+    "FIN|FIN -/FIN418.json",
+    "FIN|FIN -/FIN419.json",
+    "FIN|FIN -/FIN420.json",
+    "FIN|FIN -/FIN421.json",
+    "FIN|FIN -/FIN424.json",
+    "FIN|FIN -/FIN426.json",
+    "FIN|FIN -/FIN428.json",
+    "FIN|FIN -/FIN431.json",
+    "FIN|FIN -/FIN432.json",
+    "FIN|FIN -/FIN433.json",
     "FTA|AFCT -",
     "FTA|AFCT - Film and TV",
     "FTA|AFCT - Film and TV/FTA005.json",
@@ -2849,7 +2897,7 @@
     "UPD|UPD - Urban Planning and Design/UPD410.json",
     "XPU|LIFE - XIPU AI general education"
   ],
-  "module_file_count": 2763,
+  "module_file_count": 2810,
   "modules": [
     {
       "full_name": "Trends in Contemporary Accounting",
@@ -7976,6 +8024,12 @@
       "path": "FIN|FIN - Finance/FIN105.json"
     },
     {
+      "full_name": "Skills for the Finance Professional",
+      "module_code": "FIN106",
+      "module_level": "Level 1",
+      "path": "FIN|FIN - Finance/FIN106.json"
+    },
+    {
       "full_name": "Corporate Finance",
       "module_code": "FIN201",
       "module_level": "Level 2",
@@ -8196,6 +8250,282 @@
       "module_code": "FIN433",
       "module_level": "Level 4",
       "path": "FIN|FIN - Finance/FIN433.json"
+    },
+    {
+      "full_name": "Finance and Society",
+      "module_code": "FIN001",
+      "module_level": "Level 0",
+      "path": "FIN|FIN -/FIN001.json"
+    },
+    {
+      "full_name": "Trends in Finance and Data Analytics",
+      "module_code": "FIN002",
+      "module_level": "Level 0",
+      "path": "FIN|FIN -/FIN002.json"
+    },
+    {
+      "full_name": "Data in Action",
+      "module_code": "FIN003",
+      "module_level": "Level 0",
+      "path": "FIN|FIN -/FIN003.json"
+    },
+    {
+      "full_name": "Essentials of Finance",
+      "module_code": "FIN101",
+      "module_level": "Level 1",
+      "path": "FIN|FIN -/FIN101.json"
+    },
+    {
+      "full_name": "Foundations of Finance",
+      "module_code": "FIN102",
+      "module_level": "Level 1",
+      "path": "FIN|FIN -/FIN102.json"
+    },
+    {
+      "full_name": "Python for Data analytics",
+      "module_code": "FIN103",
+      "module_level": "Level 1",
+      "path": "FIN|FIN -/FIN103.json"
+    },
+    {
+      "full_name": "Introduction to Finance",
+      "module_code": "FIN104",
+      "module_level": "Level 1",
+      "path": "FIN|FIN -/FIN104.json"
+    },
+    {
+      "full_name": "Introduction to Finance for Accounting",
+      "module_code": "FIN105",
+      "module_level": "Level 1",
+      "path": "FIN|FIN -/FIN105.json"
+    },
+    {
+      "full_name": "Skills for the Finance Professional",
+      "module_code": "FIN106",
+      "module_level": "Level 1",
+      "path": "FIN|FIN -/FIN106.json"
+    },
+    {
+      "full_name": "Corporate Finance",
+      "module_code": "FIN201",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN201.json"
+    },
+    {
+      "full_name": "Financial Management",
+      "module_code": "FIN202",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN202.json"
+    },
+    {
+      "full_name": "Financial Instruments",
+      "module_code": "FIN204",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN204.json"
+    },
+    {
+      "full_name": "Securities Markets",
+      "module_code": "FIN206",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN206.json"
+    },
+    {
+      "full_name": "Fundamentals of Financial Technology",
+      "module_code": "FIN208",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN208.json"
+    },
+    {
+      "full_name": "Debt securities, equity and derivatives",
+      "module_code": "FIN209",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN209.json"
+    },
+    {
+      "full_name": "Business Finance",
+      "module_code": "FIN301",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN301.json"
+    },
+    {
+      "full_name": "Finance and Markets",
+      "module_code": "FIN302",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN302.json"
+    },
+    {
+      "full_name": "Financial Risk Management",
+      "module_code": "FIN303",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN303.json"
+    },
+    {
+      "full_name": "Risk Management for Business",
+      "module_code": "FIN305",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN305.json"
+    },
+    {
+      "full_name": "Corporate Finance: Theory and Practice",
+      "module_code": "FIN307",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN307.json"
+    },
+    {
+      "full_name": "Investments",
+      "module_code": "FIN309",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN309.json"
+    },
+    {
+      "full_name": "Advanced Corporate Finance",
+      "module_code": "FIN401",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN401.json"
+    },
+    {
+      "full_name": "Money and Banking",
+      "module_code": "FIN402",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN402.json"
+    },
+    {
+      "full_name": "Quantitative Methods for Finance",
+      "module_code": "FIN403",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN403.json"
+    },
+    {
+      "full_name": "Alternative Investments and Strategies",
+      "module_code": "FIN404",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN404.json"
+    },
+    {
+      "full_name": "Industry Research Project",
+      "module_code": "FIN405",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN405.json"
+    },
+    {
+      "full_name": "Fixed Income and Derivative Instruments",
+      "module_code": "FIN406",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN406.json"
+    },
+    {
+      "full_name": "Portfolio Management",
+      "module_code": "FIN408",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN408.json"
+    },
+    {
+      "full_name": "Financial Analysis",
+      "module_code": "FIN409",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN409.json"
+    },
+    {
+      "full_name": "Advanced Derivatives",
+      "module_code": "FIN410",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN410.json"
+    },
+    {
+      "full_name": "Advanced Investments",
+      "module_code": "FIN411",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN411.json"
+    },
+    {
+      "full_name": "Finance Dissertation",
+      "module_code": "FIN412",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN412.json"
+    },
+    {
+      "full_name": "Equity: Cash and Derivative Instruments",
+      "module_code": "FIN413",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN413.json"
+    },
+    {
+      "full_name": "Empirical Methods in Finance",
+      "module_code": "FIN414",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN414.json"
+    },
+    {
+      "full_name": "Ethical and Professional Standards in Finance",
+      "module_code": "FIN415",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN415.json"
+    },
+    {
+      "full_name": "Corporate Finance for Managers",
+      "module_code": "FIN416",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN416.json"
+    },
+    {
+      "full_name": "Introduction of FinTech",
+      "module_code": "FIN418",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN418.json"
+    },
+    {
+      "full_name": "Financial Derivatives",
+      "module_code": "FIN419",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN419.json"
+    },
+    {
+      "full_name": "Quantitative Trading and Asset Pricing",
+      "module_code": "FIN420",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN420.json"
+    },
+    {
+      "full_name": "Econometrics for Finance",
+      "module_code": "FIN421",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN421.json"
+    },
+    {
+      "full_name": "Financial Machine Learning",
+      "module_code": "FIN424",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN424.json"
+    },
+    {
+      "full_name": "Large Language Models and Digital Finance Analytics",
+      "module_code": "FIN426",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN426.json"
+    },
+    {
+      "full_name": "Behavioral Finance",
+      "module_code": "FIN428",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN428.json"
+    },
+    {
+      "full_name": "Quantitative Analysis for Finance and Business",
+      "module_code": "FIN431",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN431.json"
+    },
+    {
+      "full_name": "Spreadsheet Modeling",
+      "module_code": "FIN432",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN432.json"
+    },
+    {
+      "full_name": "Corporate Financial Strategy",
+      "module_code": "FIN433",
+      "module_level": "Level 4",
+      "path": "FIN|FIN -/FIN433.json"
     },
     {
       "full_name": "Film Appreciation",
