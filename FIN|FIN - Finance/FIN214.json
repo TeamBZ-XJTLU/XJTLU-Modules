@@ -1,0 +1,34 @@
+{
+  "department": {
+    "department_code": "FIN",
+    "domain_code": "FIN",
+    "full_name": "Finance"
+  },
+  "full_name": "AI and Digital Finance Analytics",
+  "module_code": "FIN214",
+  "offerings": [
+    {
+      "heading": "AI and Digital Finance Analytics",
+      "listing": {
+        "academic_year": "2028/29",
+        "domain_code": "FIN",
+        "full_name": "AI and Digital Finance Analytics",
+        "module_code": "FIN214",
+        "semester": "SEM2"
+      },
+      "overview": {
+        "Academic Year": "2028/29",
+        "Module Credits": "5",
+        "Module Level": "Level 2",
+        "Module Title": "AI and Digital Finance Analytics",
+        "Semester": "SEM2"
+      },
+      "sections": {
+        "Aims and Fit of Module": "This module aims to equip students with the interdisciplinary knowledge and technical skills required to apply artificial intelligence (AI) techniques to modern financial analytics. It focuses on synthesizing computational methods, data-driven decision-making, and financial theory to address real-world challenges in digital finance.",
+        "Learning outcomes": "A Explain the core principles of AI and machine learning as applied to financial datasets. B Analyze financial data using advanced computational tools (e.g., Python) and interpret results in a business context. C Evaluate the ethical, legal, and operational challenges of deploying AI in finance. D Communicate technical insights effectively to both technical and non-technical stakeholders.",
+        "Method of teaching and learning": "This module will be delivered by a combination of lectures and practicals. Lectures will be designed to provide essential information and introduce students to the basic tools of analysis, including some basic practice in applying the techniques. Practicals will be designed to introduce students to the usage of basic functions of statistical software and to solve practical problems."
+      },
+      "source_url": "https://modules.xjtlu.edu.cn/mod?mod_code=FIN214&psl_code=SEM2"
+    }
+  ]
+}

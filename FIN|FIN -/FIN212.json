@@ -1,0 +1,34 @@
+{
+  "department": {
+    "department_code": "FIN",
+    "domain_code": "FIN",
+    "full_name": ""
+  },
+  "full_name": "Financial Big Data Management",
+  "module_code": "FIN212",
+  "offerings": [
+    {
+      "heading": "Financial Big Data Management",
+      "listing": {
+        "academic_year": "2028/29",
+        "domain_code": "FIN",
+        "full_name": "Financial Big Data Management",
+        "module_code": "FIN212",
+        "semester": "SEM1"
+      },
+      "overview": {
+        "Academic Year": "2028/29",
+        "Module Credits": "5",
+        "Module Level": "Level 2",
+        "Module Title": "Financial Big Data Management",
+        "Semester": "SEM1"
+      },
+      "sections": {
+        "Aims and Fit of Module": "This module equips students with the skills to manage databases and ensure data security in financial services using SQL. Students will learn to query, join, and manipulate financial datasets while applying data security best practices. The course also covers integrating SQL with Python for automation and analysis, as well as leveraging big data tools for scalable financial applications.",
+        "Learning outcomes": "A. Articulate the role and importance of database management systems in financial services. B. Apply database management techniques to solve a specified financial business problem. C. Evaluate the application of big data technologies in financial analysis.",
+        "Method of teaching and learning": "This module combines weekly two-hour lectures and two-hour supervised lab sessions for every two weeks to develop financial big data management expertise. Lectures cover core concepts in SQL, datasets and tables analysis, and secure database architectures. Lab sessions provide hands-on practice, where students apply SQL programming to real-world tasks such as querying transactional datasets. Students are expecting to dedicate seven hours weekly to independent study, including lab preparation, reviewing fintech case studies, and refining SQL skills through exercises. This blended approach ensures mastery of both theoretical principles and practical tools essential for managing financial big data at scale."
+      },
+      "source_url": "https://modules.xjtlu.edu.cn/mod?mod_code=FIN212&psl_code=SEM1"
+    }
+  ]
+}

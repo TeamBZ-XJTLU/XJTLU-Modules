@@ -1,0 +1,34 @@
+{
+  "department": {
+    "department_code": "FIN",
+    "domain_code": "FIN",
+    "full_name": ""
+  },
+  "full_name": "Text Analytics in Finance",
+  "module_code": "FIN315",
+  "offerings": [
+    {
+      "heading": "Text Analytics in Finance",
+      "listing": {
+        "academic_year": "2029/30",
+        "domain_code": "FIN",
+        "full_name": "Text Analytics in Finance",
+        "module_code": "FIN315",
+        "semester": "SEM1"
+      },
+      "overview": {
+        "Academic Year": "2029/30",
+        "Module Credits": "5",
+        "Module Level": "Level 3",
+        "Module Title": "Text Analytics in Finance",
+        "Semester": "SEM1"
+      },
+      "sections": {
+        "Aims and Fit of Module": "This module introduces key concepts in natural language processing (NLP), text analytics, and text mining, with a focus on financial and economic applications, including FinTech. While students will develop their own computer programs, they are not expected to build most algorithms from scratch. Instead, the emphasis is on leveraging advanced open-source software libraries and applying them in financial contexts. The course is structured into three main sections. The first section focuses on working with real-world financial and economic textual data, covering skills such as web scraping, text processing, tokenization, stemming, and stop-word removal. The second section explores advanced NLP, text analytics, and machine learning techniques relevant to FinTech, including bag-of-words models, word weighting methods, document classification and clustering, sentiment analysis, and topic modeling. The final section covers methods for summarizing, displaying, and visualizing NLP and text analytics results in financial and economic applications.",
+        "Learning outcomes": "A. Apply quantitative textual analysis techniques to financial datasets. B. Design and implement financial applications using NLP and textual analytics tools. C. Visualize and communicate insights from textual analytics effectively to a financial audience.",
+        "Method of teaching and learning": "This module will be delivered by through lectures and labs. Lectures will be designed to provide essential information and introduce students to the basic tools of analysis, including some basic practice in applying the techniques. Labs will be designed to introduce students to the usage of basic functions of statistical software."
+      },
+      "source_url": "https://modules.xjtlu.edu.cn/mod?mod_code=FIN315&psl_code=SEM1"
+    }
+  ]
+}

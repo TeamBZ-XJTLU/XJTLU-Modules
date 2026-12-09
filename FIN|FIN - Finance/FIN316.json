@@ -1,0 +1,34 @@
+{
+  "department": {
+    "department_code": "FIN",
+    "domain_code": "FIN",
+    "full_name": "Finance"
+  },
+  "full_name": "Financial Data Mining and Analysis",
+  "module_code": "FIN316",
+  "offerings": [
+    {
+      "heading": "Financial Data Mining and Analysis",
+      "listing": {
+        "academic_year": "2029/30",
+        "domain_code": "FIN",
+        "full_name": "Financial Data Mining and Analysis",
+        "module_code": "FIN316",
+        "semester": "SEM1"
+      },
+      "overview": {
+        "Academic Year": "2029/30",
+        "Module Credits": "5",
+        "Module Level": "Level 3",
+        "Module Title": "Financial Data Mining and Analysis",
+        "Semester": "SEM1"
+      },
+      "sections": {
+        "Aims and Fit of Module": "This module offers an introduction to various text mining and analytics methods, focusing on automated approaches that require minimal manual effort. Topics covered include extracting word associations, identifying and analyzing topics in text, categorizing and clustering textual data, sentiment analysis, and integrating textual and non-textual data for joint analysis. Students will gain an understanding of fundamental concepts, principles, and techniques in text mining and analytics, equipping them with the skills to develop diverse applications in this field.",
+        "Learning outcomes": "A Explain fundamental concepts and key algorithms in text mining and analytics. B Apply statistical language models, including topic models, to analyze and extract topics from various textual data sources. C Implement and experiment with text mining and analytics algorithms, conduct text mining experiments, and refine mining results through hands-on programming tasks",
+        "Method of teaching and learning": "This module will be delivered by through lectures and labs. Lectures will be designed to provide essential information and introduce students to the basic tools of analysis, including some basic practice in applying the techniques. Labs will be designed to introduce students to utilize industry-standard programming tools, specifically Python with relevant libraries (e.g., LDA, large language models) for text mining and analytics."
+      },
+      "source_url": "https://modules.xjtlu.edu.cn/mod?mod_code=FIN316&psl_code=SEM1"
+    }
+  ]
+}

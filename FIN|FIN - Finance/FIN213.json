@@ -1,0 +1,34 @@
+{
+  "department": {
+    "department_code": "FIN",
+    "domain_code": "FIN",
+    "full_name": "Finance"
+  },
+  "full_name": "International Finance",
+  "module_code": "FIN213",
+  "offerings": [
+    {
+      "heading": "International Finance",
+      "listing": {
+        "academic_year": "2028/29",
+        "domain_code": "FIN",
+        "full_name": "International Finance",
+        "module_code": "FIN213",
+        "semester": "SEM2"
+      },
+      "overview": {
+        "Academic Year": "2028/29",
+        "Module Credits": "5",
+        "Module Level": "Level 2",
+        "Module Title": "International Finance",
+        "Semester": "SEM2"
+      },
+      "sections": {
+        "Aims and Fit of Module": "This module aims to provide students with a comprehensive understanding of the theories, institutions, and practices that shape international financial markets. It equips learners with the analytical tools to evaluate exchange rate dynamics, assess global financial risks, and understand the macroeconomic policies governing open economies. Weekly lectures deliver core theories (e.g., exchange rate models, balance of payments adjustments), while tutorials focus on practical applications, such as hedging simulations and capital budgeting exercises.",
+        "Learning outcomes": "A Analyze the determinants of exchange rates and the functioning of foreign exchange markets. B Evaluate strategies for managing exchange rate risk using financial derivatives. C Apply international capital budgeting techniques to cross-border investment decisions. D Critique the role of international financial institutions in resolving economic crises. E Discuss contemporary challenges in global finance (e.g., digital currencies, climate finance).",
+        "Method of teaching and learning": "The module combines weekly lectures and tutorials to integrate theory and practice."
+      },
+      "source_url": "https://modules.xjtlu.edu.cn/mod?mod_code=FIN213&psl_code=SEM2"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "department": {
+    "department_code": "FIN",
+    "domain_code": "FIN",
+    "full_name": "Finance"
+  },
+  "full_name": "Financial Machine Learning",
+  "module_code": "FIN310",
+  "offerings": [
+    {
+      "heading": "Financial Machine Learning",
+      "listing": {
+        "academic_year": "2029/30",
+        "domain_code": "FIN",
+        "full_name": "Financial Machine Learning",
+        "module_code": "FIN310",
+        "semester": "SEM2"
+      },
+      "overview": {
+        "Academic Year": "2029/30",
+        "Module Credits": "5",
+        "Module Level": "Level 3",
+        "Module Title": "Financial Machine Learning",
+        "Semester": "SEM2"
+      },
+      "sections": {
+        "Aims and Fit of Module": "This module aims to equip students with the essential skills to understand and implement advanced techniques in data mining and machine learning. Upon successful completion, students will be able to critically evaluate various methodologies, assessing their strengths and limitations in the context of financial applications. They will develop the ability to propose and implement effective strategies to tackle complex financial problems, leveraging data-driven insights. Furthermore, students will learn to analyze and interpret the results of their work, enabling them to formulate well-founded recommendations that can be communicated effectively to stakeholders.",
+        "Learning outcomes": "A Demonstrate the ability to critically compare and contrast various estimation techniques. B Develop and implement appropriate methodologies tailored to effectively address specific problems. C Analyze the outcomes of implemented methodologies to produce a comprehensive set of actionable recommendations, supported by data-driven insights. D Identify and propose improvements to existing empirical analyses.",
+        "Method of teaching and learning": "Engaging lectures that introduce core concepts and theories, encouraging active participation and discussion among students. Hands-on workshops where students apply theoretical knowledge to real-world scenarios, using relevant software and tools to reinforce learning."
+      },
+      "source_url": "https://modules.xjtlu.edu.cn/mod?mod_code=FIN310&psl_code=SEM2"
+    }
+  ]
+}

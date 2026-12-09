@@ -1,0 +1,34 @@
+{
+  "department": {
+    "department_code": "FIN",
+    "domain_code": "FIN",
+    "full_name": "Finance"
+  },
+  "full_name": "Ethics and Regulations in Finance",
+  "module_code": "FIN210",
+  "offerings": [
+    {
+      "heading": "Ethics and Regulations in Finance",
+      "listing": {
+        "academic_year": "2028/29",
+        "domain_code": "FIN",
+        "full_name": "Ethics and Regulations in Finance",
+        "module_code": "FIN210",
+        "semester": "SEM2"
+      },
+      "overview": {
+        "Academic Year": "2028/29",
+        "Module Credits": "5",
+        "Module Level": "Level 2",
+        "Module Title": "Ethics and Regulations in Finance",
+        "Semester": "SEM2"
+      },
+      "sections": {
+        "Aims and Fit of Module": "This module aims to develop students' critical understanding of ethics, ethical theories, and their application to the financial services industry. It examines key ethical dilemmas in finance and explores how ethical frameworks can guide decision-making in professional contexts. The module reviews current regulatory pressures facing financial institutions and analyzes the micro- and macro-economic factors that influence compliance and organizational performance. Students will engage with real-world case studies to understand the practical challenges of maintaining ethical standards while meeting business objectives in regulated financial environments. Weekly lectures deliver core theories, while tutorials focus on practical applications.",
+        "Learning outcomes": "A Evaluate ethical theories and their application to contemporary issues in financial services. B Analyze the regulatory frameworks governing financial institutions and their impact on industry practices. C Assess the role of global standard-setting bodies in shaping financial regulation and supervision. D Compare international regulatory approaches to key challenges in financial markets. E Identify operational, compliance and reputational risks facing financial institutions in regulated environments.",
+        "Method of teaching and learning": "The module combines weekly lectures and tutorials to integrate theory and practice."
+      },
+      "source_url": "https://modules.xjtlu.edu.cn/mod?mod_code=FIN210&psl_code=SEM2"
+    }
+  ]
+}

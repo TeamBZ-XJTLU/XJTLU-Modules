@@ -889,18 +889,34 @@
     "FIN|FIN - Finance/FIN104.json",
     "FIN|FIN - Finance/FIN105.json",
     "FIN|FIN - Finance/FIN106.json",
+    "FIN|FIN - Finance/FIN107.json",
+    "FIN|FIN - Finance/FIN108.json",
+    "FIN|FIN - Finance/FIN109.json",
+    "FIN|FIN - Finance/FIN110.json",
     "FIN|FIN - Finance/FIN201.json",
     "FIN|FIN - Finance/FIN202.json",
     "FIN|FIN - Finance/FIN204.json",
     "FIN|FIN - Finance/FIN206.json",
     "FIN|FIN - Finance/FIN208.json",
     "FIN|FIN - Finance/FIN209.json",
+    "FIN|FIN - Finance/FIN210.json",
+    "FIN|FIN - Finance/FIN211.json",
+    "FIN|FIN - Finance/FIN212.json",
+    "FIN|FIN - Finance/FIN213.json",
+    "FIN|FIN - Finance/FIN214.json",
     "FIN|FIN - Finance/FIN301.json",
     "FIN|FIN - Finance/FIN302.json",
     "FIN|FIN - Finance/FIN303.json",
     "FIN|FIN - Finance/FIN305.json",
     "FIN|FIN - Finance/FIN307.json",
     "FIN|FIN - Finance/FIN309.json",
+    "FIN|FIN - Finance/FIN310.json",
+    "FIN|FIN - Finance/FIN311.json",
+    "FIN|FIN - Finance/FIN312.json",
+    "FIN|FIN - Finance/FIN313.json",
+    "FIN|FIN - Finance/FIN314.json",
+    "FIN|FIN - Finance/FIN315.json",
+    "FIN|FIN - Finance/FIN316.json",
     "FIN|FIN - Finance/FIN401.json",
     "FIN|FIN - Finance/FIN402.json",
     "FIN|FIN - Finance/FIN403.json",
@@ -935,18 +951,34 @@
     "FIN|FIN -/FIN104.json",
     "FIN|FIN -/FIN105.json",
     "FIN|FIN -/FIN106.json",
+    "FIN|FIN -/FIN107.json",
+    "FIN|FIN -/FIN108.json",
+    "FIN|FIN -/FIN109.json",
+    "FIN|FIN -/FIN110.json",
     "FIN|FIN -/FIN201.json",
     "FIN|FIN -/FIN202.json",
     "FIN|FIN -/FIN204.json",
     "FIN|FIN -/FIN206.json",
     "FIN|FIN -/FIN208.json",
     "FIN|FIN -/FIN209.json",
+    "FIN|FIN -/FIN210.json",
+    "FIN|FIN -/FIN211.json",
+    "FIN|FIN -/FIN212.json",
+    "FIN|FIN -/FIN213.json",
+    "FIN|FIN -/FIN214.json",
     "FIN|FIN -/FIN301.json",
     "FIN|FIN -/FIN302.json",
     "FIN|FIN -/FIN303.json",
     "FIN|FIN -/FIN305.json",
     "FIN|FIN -/FIN307.json",
     "FIN|FIN -/FIN309.json",
+    "FIN|FIN -/FIN310.json",
+    "FIN|FIN -/FIN311.json",
+    "FIN|FIN -/FIN312.json",
+    "FIN|FIN -/FIN313.json",
+    "FIN|FIN -/FIN314.json",
+    "FIN|FIN -/FIN315.json",
+    "FIN|FIN -/FIN316.json",
     "FIN|FIN -/FIN401.json",
     "FIN|FIN -/FIN402.json",
     "FIN|FIN -/FIN403.json",
@@ -2897,7 +2929,7 @@
     "UPD|UPD - Urban Planning and Design/UPD410.json",
     "XPU|LIFE - XIPU AI general education"
   ],
-  "module_file_count": 2810,
+  "module_file_count": 2842,
   "modules": [
     {
       "full_name": "Trends in Contemporary Accounting",
@@ -8030,6 +8062,30 @@
       "path": "FIN|FIN - Finance/FIN106.json"
     },
     {
+      "full_name": "Python for Data Analytics",
+      "module_code": "FIN107",
+      "module_level": "Level 1",
+      "path": "FIN|FIN - Finance/FIN107.json"
+    },
+    {
+      "full_name": "Economics of Risk and Uncertainty",
+      "module_code": "FIN108",
+      "module_level": "Level 1",
+      "path": "FIN|FIN - Finance/FIN108.json"
+    },
+    {
+      "full_name": "Computational Methods (using Python)",
+      "module_code": "FIN109",
+      "module_level": "Level 1",
+      "path": "FIN|FIN - Finance/FIN109.json"
+    },
+    {
+      "full_name": "Introduction to the Graduate Recruitment Process",
+      "module_code": "FIN110",
+      "module_level": "Level 1",
+      "path": "FIN|FIN - Finance/FIN110.json"
+    },
+    {
       "full_name": "Corporate Finance",
       "module_code": "FIN201",
       "module_level": "Level 2",
@@ -8066,6 +8122,36 @@
       "path": "FIN|FIN - Finance/FIN209.json"
     },
     {
+      "full_name": "Ethics and Regulations in Finance",
+      "module_code": "FIN210",
+      "module_level": "Level 2",
+      "path": "FIN|FIN - Finance/FIN210.json"
+    },
+    {
+      "full_name": "Data Visualisation for Business",
+      "module_code": "FIN211",
+      "module_level": "Level 2",
+      "path": "FIN|FIN - Finance/FIN211.json"
+    },
+    {
+      "full_name": "Financial Big Data Management",
+      "module_code": "FIN212",
+      "module_level": "Level 2",
+      "path": "FIN|FIN - Finance/FIN212.json"
+    },
+    {
+      "full_name": "International Finance",
+      "module_code": "FIN213",
+      "module_level": "Level 2",
+      "path": "FIN|FIN - Finance/FIN213.json"
+    },
+    {
+      "full_name": "AI and Digital Finance Analytics",
+      "module_code": "FIN214",
+      "module_level": "Level 2",
+      "path": "FIN|FIN - Finance/FIN214.json"
+    },
+    {
       "full_name": "Business Finance",
       "module_code": "FIN301",
       "module_level": "Level 3",
@@ -8100,6 +8186,48 @@
       "module_code": "FIN309",
       "module_level": "Level 3",
       "path": "FIN|FIN - Finance/FIN309.json"
+    },
+    {
+      "full_name": "Financial Machine Learning",
+      "module_code": "FIN310",
+      "module_level": "Level 3",
+      "path": "FIN|FIN - Finance/FIN310.json"
+    },
+    {
+      "full_name": "Derivative Securities",
+      "module_code": "FIN311",
+      "module_level": "Level 2",
+      "path": "FIN|FIN - Finance/FIN311.json"
+    },
+    {
+      "full_name": "Block Chain Applications in Finance",
+      "module_code": "FIN312",
+      "module_level": "Level 3",
+      "path": "FIN|FIN - Finance/FIN312.json"
+    },
+    {
+      "full_name": "Banking and the Financial System",
+      "module_code": "FIN313",
+      "module_level": "Level 3",
+      "path": "FIN|FIN - Finance/FIN313.json"
+    },
+    {
+      "full_name": "Quantitative Investment",
+      "module_code": "FIN314",
+      "module_level": "Level 3",
+      "path": "FIN|FIN - Finance/FIN314.json"
+    },
+    {
+      "full_name": "Text Analytics in Finance",
+      "module_code": "FIN315",
+      "module_level": "Level 3",
+      "path": "FIN|FIN - Finance/FIN315.json"
+    },
+    {
+      "full_name": "Financial Data Mining and Analysis",
+      "module_code": "FIN316",
+      "module_level": "Level 3",
+      "path": "FIN|FIN - Finance/FIN316.json"
     },
     {
       "full_name": "Advanced Corporate Finance",
@@ -8306,6 +8434,30 @@
       "path": "FIN|FIN -/FIN106.json"
     },
     {
+      "full_name": "Python for Data Analytics",
+      "module_code": "FIN107",
+      "module_level": "Level 1",
+      "path": "FIN|FIN -/FIN107.json"
+    },
+    {
+      "full_name": "Economics of Risk and Uncertainty",
+      "module_code": "FIN108",
+      "module_level": "Level 1",
+      "path": "FIN|FIN -/FIN108.json"
+    },
+    {
+      "full_name": "Computational Methods (using Python)",
+      "module_code": "FIN109",
+      "module_level": "Level 1",
+      "path": "FIN|FIN -/FIN109.json"
+    },
+    {
+      "full_name": "Introduction to the Graduate Recruitment Process",
+      "module_code": "FIN110",
+      "module_level": "Level 1",
+      "path": "FIN|FIN -/FIN110.json"
+    },
+    {
       "full_name": "Corporate Finance",
       "module_code": "FIN201",
       "module_level": "Level 2",
@@ -8342,6 +8494,36 @@
       "path": "FIN|FIN -/FIN209.json"
     },
     {
+      "full_name": "Ethics and Regulations in Finance",
+      "module_code": "FIN210",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN210.json"
+    },
+    {
+      "full_name": "Data Visualisation for Business",
+      "module_code": "FIN211",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN211.json"
+    },
+    {
+      "full_name": "Financial Big Data Management",
+      "module_code": "FIN212",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN212.json"
+    },
+    {
+      "full_name": "International Finance",
+      "module_code": "FIN213",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN213.json"
+    },
+    {
+      "full_name": "AI and Digital Finance Analytics",
+      "module_code": "FIN214",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN214.json"
+    },
+    {
       "full_name": "Business Finance",
       "module_code": "FIN301",
       "module_level": "Level 3",
@@ -8376,6 +8558,48 @@
       "module_code": "FIN309",
       "module_level": "Level 3",
       "path": "FIN|FIN -/FIN309.json"
+    },
+    {
+      "full_name": "Financial Machine Learning",
+      "module_code": "FIN310",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN310.json"
+    },
+    {
+      "full_name": "Derivative Securities",
+      "module_code": "FIN311",
+      "module_level": "Level 2",
+      "path": "FIN|FIN -/FIN311.json"
+    },
+    {
+      "full_name": "Block Chain Applications in Finance",
+      "module_code": "FIN312",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN312.json"
+    },
+    {
+      "full_name": "Banking and the Financial System",
+      "module_code": "FIN313",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN313.json"
+    },
+    {
+      "full_name": "Quantitative Investment",
+      "module_code": "FIN314",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN314.json"
+    },
+    {
+      "full_name": "Text Analytics in Finance",
+      "module_code": "FIN315",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN315.json"
+    },
+    {
+      "full_name": "Financial Data Mining and Analysis",
+      "module_code": "FIN316",
+      "module_level": "Level 3",
+      "path": "FIN|FIN -/FIN316.json"
     },
     {
       "full_name": "Advanced Corporate Finance",

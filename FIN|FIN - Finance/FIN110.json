@@ -1,0 +1,34 @@
+{
+  "department": {
+    "department_code": "FIN",
+    "domain_code": "FIN",
+    "full_name": "Finance"
+  },
+  "full_name": "Introduction to the Graduate Recruitment Process",
+  "module_code": "FIN110",
+  "offerings": [
+    {
+      "heading": "Introduction to the Graduate Recruitment Process",
+      "listing": {
+        "academic_year": "2027/28",
+        "domain_code": "FIN",
+        "full_name": "Introduction to the Graduate Recruitment Process",
+        "module_code": "FIN110",
+        "semester": "SEM2"
+      },
+      "overview": {
+        "Academic Year": "2027/28",
+        "Module Credits": "5",
+        "Module Level": "Level 1",
+        "Module Title": "Introduction to the Graduate Recruitment Process",
+        "Semester": "SEM2"
+      },
+      "sections": {
+        "Aims and Fit of Module": "This module aims to introduce students to the graduate recruitment process by providing them with the skills required to secure a work placement or summer internship. It also provides the opportunity to acquire, develop and apply these skills.",
+        "Learning outcomes": "A. Critically self-evaluate skills against employer requirements to identify and justify development needs. B. Research and analyze career opportunities aligned with their degree and personal aspirations. C. Apply effective oral and written communication skills in a business context (e.g., interviews, applications). D. Collaborate effectively in a team setting to achieve a common objective. E. Identify key commercial issues facing contemporary organisations.",
+        "Method of teaching and learning": "This module will be delivered by a combination of lectures and tutorials. The lectures will be designed to allow time and space for meaningful discussion of topics related to the graduate recruitment process of students. The module leader will take the role of facilitator. The lectures will include guest lectures and/or other activities led, for instance, by the Careers and Employability office focused on skills required to secure a work placement or summer internship. During the tutorials, we will foster student community and engagement by working with others to acquire, develop and apply these skills. Students will use the self-study time utilising skills presented in seminars and perform independent research in preparation for interviews / CV prep / applications / coursework."
+      },
+      "source_url": "https://modules.xjtlu.edu.cn/mod?mod_code=FIN110&psl_code=SEM2"
+    }
+  ]
+}

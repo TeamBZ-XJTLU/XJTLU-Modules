@@ -1,0 +1,34 @@
+{
+  "department": {
+    "department_code": "FIN",
+    "domain_code": "FIN",
+    "full_name": "Finance"
+  },
+  "full_name": "Quantitative Investment",
+  "module_code": "FIN314",
+  "offerings": [
+    {
+      "heading": "Quantitative Investment",
+      "listing": {
+        "academic_year": "2029/30",
+        "domain_code": "FIN",
+        "full_name": "Quantitative Investment",
+        "module_code": "FIN314",
+        "semester": "SEM2"
+      },
+      "overview": {
+        "Academic Year": "2029/30",
+        "Module Credits": "5",
+        "Module Level": "Level 3",
+        "Module Title": "Quantitative Investment",
+        "Semester": "SEM2"
+      },
+      "sections": {
+        "Aims and Fit of Module": "This course aims to introduce the fundamental principles and quantitative techniques used in modern investment management, covering essential topics such as risk-return analysis, market efficiency, asset pricing models, portfolio evaluation, and hedge fund strategies. It provides both theoretical foundations and practical skills to develop, test, and implement data-driven investment strategies in real-world markets, while addressing the challenges and opportunities in today's evolving financial landscape.",
+        "Learning outcomes": "A. Critically analyze, compare, and illustrate contending capital pricing models. B. Apply portfolio performance evaluation techniques using relevant metrics. C. Develop programs (e.g., in Python) to automate portfolio performance evaluation.",
+        "Method of teaching and learning": "This course blends theoretical foundations with hands-on implementation to develop students' quantitative portfolio management skills. Lectures will cover core theories of portfolio construction and performance evaluation, supplemented by real-world case studies. Through supervised lab sessions, students will apply these concepts by coding investment strategies, with structured exercises progressing from basic asset allocation to advanced factor models. The tutorial component reinforces learning through practices."
+      },
+      "source_url": "https://modules.xjtlu.edu.cn/mod?mod_code=FIN314&psl_code=SEM2"
+    }
+  ]
+}
