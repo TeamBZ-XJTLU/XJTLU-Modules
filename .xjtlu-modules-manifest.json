@@ -1,6 +1,6 @@
 {
   "base_url": "https://modules.xjtlu.edu.cn",
-  "department_count": 82,
+  "department_count": 85,
   "error_count": 0,
   "errors": [],
   "generated_paths": [
@@ -1161,6 +1161,7 @@
     "HSS|HSS - Humanities and Social Sciences/HSS101.json",
     "HSS|HSS - Humanities and Social Sciences/HSS102.json",
     "HSS|HSS - Humanities and Social Sciences/HSS301.json",
+    "IET|LIFE -",
     "IET|LIFE - Industry and Enterprise Tailored Education",
     "IET|LIFE - Industry and Enterprise Tailored Education/IET101.json",
     "IET|LIFE - Industry and Enterprise Tailored Education/IET102.json",
@@ -1173,6 +1174,17 @@
     "IET|LIFE - Industry and Enterprise Tailored Education/IET203.json",
     "IET|LIFE - Industry and Enterprise Tailored Education/IET204.json",
     "IET|LIFE - Industry and Enterprise Tailored Education/IET205.json",
+    "IET|LIFE -/IET101.json",
+    "IET|LIFE -/IET102.json",
+    "IET|LIFE -/IET103.json",
+    "IET|LIFE -/IET104.json",
+    "IET|LIFE -/IET105.json",
+    "IET|LIFE -/IET106.json",
+    "IET|LIFE -/IET201.json",
+    "IET|LIFE -/IET202.json",
+    "IET|LIFE -/IET203.json",
+    "IET|LIFE -/IET204.json",
+    "IET|LIFE -/IET205.json",
     "IFBTC|IFS -",
     "IFBTC|IFS - Intelligent Finance and Business",
     "IFBTC|IFS - Intelligent Finance and Business/IFB001TC.json",
@@ -1407,6 +1419,7 @@
     "INS|INS -/INS419.json",
     "INS|INS -/INS420.json",
     "INS|INS -/INS421.json",
+    "IOM|IOM -",
     "IOM|IOM - Intelligent Operations and Marketing",
     "IOM|IOM - Intelligent Operations and Marketing/IOM006.json",
     "IOM|IOM - Intelligent Operations and Marketing/IOM101.json",
@@ -1485,6 +1498,83 @@
     "IOM|IOM - Intelligent Operations and Marketing/IOM448.json",
     "IOM|IOM - Intelligent Operations and Marketing/IOM449.json",
     "IOM|IOM - Intelligent Operations and Marketing/IOM450.json",
+    "IOM|IOM -/IOM006.json",
+    "IOM|IOM -/IOM101.json",
+    "IOM|IOM -/IOM102.json",
+    "IOM|IOM -/IOM103.json",
+    "IOM|IOM -/IOM104.json",
+    "IOM|IOM -/IOM105.json",
+    "IOM|IOM -/IOM106.json",
+    "IOM|IOM -/IOM109.json",
+    "IOM|IOM -/IOM121.json",
+    "IOM|IOM -/IOM201.json",
+    "IOM|IOM -/IOM202.json",
+    "IOM|IOM -/IOM203.json",
+    "IOM|IOM -/IOM204.json",
+    "IOM|IOM -/IOM205.json",
+    "IOM|IOM -/IOM206.json",
+    "IOM|IOM -/IOM207.json",
+    "IOM|IOM -/IOM208.json",
+    "IOM|IOM -/IOM209.json",
+    "IOM|IOM -/IOM210.json",
+    "IOM|IOM -/IOM211.json",
+    "IOM|IOM -/IOM212.json",
+    "IOM|IOM -/IOM213.json",
+    "IOM|IOM -/IOM214.json",
+    "IOM|IOM -/IOM216.json",
+    "IOM|IOM -/IOM218.json",
+    "IOM|IOM -/IOM301.json",
+    "IOM|IOM -/IOM302.json",
+    "IOM|IOM -/IOM303.json",
+    "IOM|IOM -/IOM304.json",
+    "IOM|IOM -/IOM305.json",
+    "IOM|IOM -/IOM306.json",
+    "IOM|IOM -/IOM307.json",
+    "IOM|IOM -/IOM311.json",
+    "IOM|IOM -/IOM312.json",
+    "IOM|IOM -/IOM313.json",
+    "IOM|IOM -/IOM314.json",
+    "IOM|IOM -/IOM315.json",
+    "IOM|IOM -/IOM402.json",
+    "IOM|IOM -/IOM403.json",
+    "IOM|IOM -/IOM404.json",
+    "IOM|IOM -/IOM405.json",
+    "IOM|IOM -/IOM407.json",
+    "IOM|IOM -/IOM408.json",
+    "IOM|IOM -/IOM409.json",
+    "IOM|IOM -/IOM410.json",
+    "IOM|IOM -/IOM411.json",
+    "IOM|IOM -/IOM412.json",
+    "IOM|IOM -/IOM413.json",
+    "IOM|IOM -/IOM414.json",
+    "IOM|IOM -/IOM415.json",
+    "IOM|IOM -/IOM416.json",
+    "IOM|IOM -/IOM417.json",
+    "IOM|IOM -/IOM418.json",
+    "IOM|IOM -/IOM419.json",
+    "IOM|IOM -/IOM420.json",
+    "IOM|IOM -/IOM421.json",
+    "IOM|IOM -/IOM422.json",
+    "IOM|IOM -/IOM423.json",
+    "IOM|IOM -/IOM424.json",
+    "IOM|IOM -/IOM425.json",
+    "IOM|IOM -/IOM426.json",
+    "IOM|IOM -/IOM428.json",
+    "IOM|IOM -/IOM430.json",
+    "IOM|IOM -/IOM435.json",
+    "IOM|IOM -/IOM438.json",
+    "IOM|IOM -/IOM439.json",
+    "IOM|IOM -/IOM440.json",
+    "IOM|IOM -/IOM441.json",
+    "IOM|IOM -/IOM442.json",
+    "IOM|IOM -/IOM443.json",
+    "IOM|IOM -/IOM444.json",
+    "IOM|IOM -/IOM445.json",
+    "IOM|IOM -/IOM446.json",
+    "IOM|IOM -/IOM447.json",
+    "IOM|IOM -/IOM448.json",
+    "IOM|IOM -/IOM449.json",
+    "IOM|IOM -/IOM450.json",
     "IOTTC|IOT -",
     "IOTTC|IOT - Internet of things",
     "IOTTC|IOT - Internet of things/IOT001TC.json",
@@ -2749,6 +2839,7 @@
     "RBETC|IRE -/RBE412TC.json",
     "RBETC|IRE -/RBE413TC.json",
     "RBETC|IRE -/RBE414TC.json",
+    "SMO|SMO -",
     "SMO|SMO - Strategic Management and Organizations",
     "SMO|SMO - Strategic Management and Organizations/SMO001.json",
     "SMO|SMO - Strategic Management and Organizations/SMO003.json",
@@ -2808,6 +2899,64 @@
     "SMO|SMO - Strategic Management and Organizations/SMO428.json",
     "SMO|SMO - Strategic Management and Organizations/SMO429.json",
     "SMO|SMO - Strategic Management and Organizations/SMO430.json",
+    "SMO|SMO -/SMO001.json",
+    "SMO|SMO -/SMO003.json",
+    "SMO|SMO -/SMO005.json",
+    "SMO|SMO -/SMO008.json",
+    "SMO|SMO -/SMO102.json",
+    "SMO|SMO -/SMO103.json",
+    "SMO|SMO -/SMO104.json",
+    "SMO|SMO -/SMO105.json",
+    "SMO|SMO -/SMO106.json",
+    "SMO|SMO -/SMO108.json",
+    "SMO|SMO -/SMO111.json",
+    "SMO|SMO -/SMO201.json",
+    "SMO|SMO -/SMO202.json",
+    "SMO|SMO -/SMO203.json",
+    "SMO|SMO -/SMO204.json",
+    "SMO|SMO -/SMO205.json",
+    "SMO|SMO -/SMO206.json",
+    "SMO|SMO -/SMO207.json",
+    "SMO|SMO -/SMO208.json",
+    "SMO|SMO -/SMO209.json",
+    "SMO|SMO -/SMO211.json",
+    "SMO|SMO -/SMO212.json",
+    "SMO|SMO -/SMO213.json",
+    "SMO|SMO -/SMO214.json",
+    "SMO|SMO -/SMO301.json",
+    "SMO|SMO -/SMO302.json",
+    "SMO|SMO -/SMO303.json",
+    "SMO|SMO -/SMO304.json",
+    "SMO|SMO -/SMO305.json",
+    "SMO|SMO -/SMO306.json",
+    "SMO|SMO -/SMO307.json",
+    "SMO|SMO -/SMO308.json",
+    "SMO|SMO -/SMO309.json",
+    "SMO|SMO -/SMO310.json",
+    "SMO|SMO -/SMO401.json",
+    "SMO|SMO -/SMO402.json",
+    "SMO|SMO -/SMO403.json",
+    "SMO|SMO -/SMO405.json",
+    "SMO|SMO -/SMO407.json",
+    "SMO|SMO -/SMO408.json",
+    "SMO|SMO -/SMO409.json",
+    "SMO|SMO -/SMO410.json",
+    "SMO|SMO -/SMO411.json",
+    "SMO|SMO -/SMO412.json",
+    "SMO|SMO -/SMO413.json",
+    "SMO|SMO -/SMO416.json",
+    "SMO|SMO -/SMO417.json",
+    "SMO|SMO -/SMO420.json",
+    "SMO|SMO -/SMO421.json",
+    "SMO|SMO -/SMO422.json",
+    "SMO|SMO -/SMO423.json",
+    "SMO|SMO -/SMO424.json",
+    "SMO|SMO -/SMO425.json",
+    "SMO|SMO -/SMO426.json",
+    "SMO|SMO -/SMO427.json",
+    "SMO|SMO -/SMO428.json",
+    "SMO|SMO -/SMO429.json",
+    "SMO|SMO -/SMO430.json",
     "SOE|SOE -",
     "SOE|SOE -/SOE001TC.json",
     "SOE|SOE -/SOE101.json",
@@ -2929,7 +3078,7 @@
     "UPD|UPD - Urban Planning and Design/UPD410.json",
     "XPU|LIFE - XIPU AI general education"
   ],
-  "module_file_count": 2842,
+  "module_file_count": 2988,
   "modules": [
     {
       "full_name": "Trends in Contemporary Accounting",
@@ -8196,7 +8345,7 @@
     {
       "full_name": "Derivative Securities",
       "module_code": "FIN311",
-      "module_level": "Level 2",
+      "module_level": "Level 3",
       "path": "FIN|FIN - Finance/FIN311.json"
     },
     {
@@ -8568,7 +8717,7 @@
     {
       "full_name": "Derivative Securities",
       "module_code": "FIN311",
-      "module_level": "Level 2",
+      "module_level": "Level 3",
       "path": "FIN|FIN -/FIN311.json"
     },
     {
@@ -9734,6 +9883,72 @@
       "module_code": "IET205",
       "module_level": "Level 2",
       "path": "IET|LIFE - Industry and Enterprise Tailored Education/IET205.json"
+    },
+    {
+      "full_name": "Exploring Industries",
+      "module_code": "IET101",
+      "module_level": "Level 1",
+      "path": "IET|LIFE -/IET101.json"
+    },
+    {
+      "full_name": "Advances in Finance",
+      "module_code": "IET102",
+      "module_level": "Level 1",
+      "path": "IET|LIFE -/IET102.json"
+    },
+    {
+      "full_name": "Fundamentals of Operations Management",
+      "module_code": "IET103",
+      "module_level": "Level 1",
+      "path": "IET|LIFE -/IET103.json"
+    },
+    {
+      "full_name": "Industrial Advances in Film and TV",
+      "module_code": "IET104",
+      "module_level": "Level 1",
+      "path": "IET|LIFE -/IET104.json"
+    },
+    {
+      "full_name": "Industrial Advances in regional development",
+      "module_code": "IET105",
+      "module_level": "Level 1",
+      "path": "IET|LIFE -/IET105.json"
+    },
+    {
+      "full_name": "Exploring Enterprises and Organisations",
+      "module_code": "IET106",
+      "module_level": "Level 1",
+      "path": "IET|LIFE -/IET106.json"
+    },
+    {
+      "full_name": "Global Trends in Industrial Development",
+      "module_code": "IET201",
+      "module_level": "Level 2",
+      "path": "IET|LIFE -/IET201.json"
+    },
+    {
+      "full_name": "Professional Skills for the workplace",
+      "module_code": "IET202",
+      "module_level": "Level 2",
+      "path": "IET|LIFE -/IET202.json"
+    },
+    {
+      "full_name": "Industry-Based Project",
+      "module_code": "IET203",
+      "module_level": "Level 2",
+      "path": "IET|LIFE -/IET203.json"
+    },
+    {
+      "full_name": "Logistics Management Systems and Technologies",
+      "module_code": "IET204",
+      "module_level": "Level 2",
+      "path": "IET|LIFE -/IET204.json"
+    },
+    {
+      "full_name": "Supply Chain Management",
+      "module_code": "IET205",
+      "module_level": "Level 2",
+      "path": "IET|LIFE -/IET205.json"
     },
     {
       "full_name": "Exploring Intelligent Supply Chains with Smart Business Practices",
@@ -11564,6 +11779,468 @@
       "module_code": "IOM450",
       "module_level": "Level 4",
       "path": "IOM|IOM - Intelligent Operations and Marketing/IOM450.json"
+    },
+    {
+      "full_name": "Trends in marketing and information technology",
+      "module_code": "IOM006",
+      "module_level": "Level 0",
+      "path": "IOM|IOM -/IOM006.json"
+    },
+    {
+      "full_name": "Fundamentals of Marketing",
+      "module_code": "IOM101",
+      "module_level": "Level 1",
+      "path": "IOM|IOM -/IOM101.json"
+    },
+    {
+      "full_name": "Consumer Behaviour",
+      "module_code": "IOM102",
+      "module_level": "Level 1",
+      "path": "IOM|IOM -/IOM102.json"
+    },
+    {
+      "full_name": "Artificial Intelligence In Business",
+      "module_code": "IOM103",
+      "module_level": "Level 1",
+      "path": "IOM|IOM -/IOM103.json"
+    },
+    {
+      "full_name": "Integrated Marketing Communications",
+      "module_code": "IOM104",
+      "module_level": "Level 1",
+      "path": "IOM|IOM -/IOM104.json"
+    },
+    {
+      "full_name": "Artificial Intelligence for Managerial Decision Making",
+      "module_code": "IOM105",
+      "module_level": "Level 1",
+      "path": "IOM|IOM -/IOM105.json"
+    },
+    {
+      "full_name": "Principles of Operations",
+      "module_code": "IOM106",
+      "module_level": "Level 1",
+      "path": "IOM|IOM -/IOM106.json"
+    },
+    {
+      "full_name": "Database Systems",
+      "module_code": "IOM109",
+      "module_level": "Level 1",
+      "path": "IOM|IOM -/IOM109.json"
+    },
+    {
+      "full_name": "Statistics for Business",
+      "module_code": "IOM121",
+      "module_level": "Level 1",
+      "path": "IOM|IOM -/IOM121.json"
+    },
+    {
+      "full_name": "E-Business Systems",
+      "module_code": "IOM201",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM201.json"
+    },
+    {
+      "full_name": "Digital Marketing",
+      "module_code": "IOM202",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM202.json"
+    },
+    {
+      "full_name": "Omnichannel Management",
+      "module_code": "IOM203",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM203.json"
+    },
+    {
+      "full_name": "Services Marketing",
+      "module_code": "IOM204",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM204.json"
+    },
+    {
+      "full_name": "Advanced Database Management",
+      "module_code": "IOM205",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM205.json"
+    },
+    {
+      "full_name": "Project Management Essentials",
+      "module_code": "IOM206",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM206.json"
+    },
+    {
+      "full_name": "Qualitative Research Methods in Management Research",
+      "module_code": "IOM207",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM207.json"
+    },
+    {
+      "full_name": "Market Research",
+      "module_code": "IOM208",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM208.json"
+    },
+    {
+      "full_name": "Business Intelligence",
+      "module_code": "IOM209",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM209.json"
+    },
+    {
+      "full_name": "Digitalization for Sustainability",
+      "module_code": "IOM210",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM210.json"
+    },
+    {
+      "full_name": "Applications of Agentic AI in Business",
+      "module_code": "IOM211",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM211.json"
+    },
+    {
+      "full_name": "Integrated Marketing Communications",
+      "module_code": "IOM212",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM212.json"
+    },
+    {
+      "full_name": "Introduction to Data Analytics",
+      "module_code": "IOM213",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM213.json"
+    },
+    {
+      "full_name": "Data-Driven Marketing",
+      "module_code": "IOM214",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM214.json"
+    },
+    {
+      "full_name": "Project Management for Information Systems",
+      "module_code": "IOM216",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM216.json"
+    },
+    {
+      "full_name": "Cybersecurity Management",
+      "module_code": "IOM218",
+      "module_level": "Level 2",
+      "path": "IOM|IOM -/IOM218.json"
+    },
+    {
+      "full_name": "Computer-Based Trading in Financial Markets",
+      "module_code": "IOM301",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM301.json"
+    },
+    {
+      "full_name": "E-Business Models and Strategies",
+      "module_code": "IOM302",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM302.json"
+    },
+    {
+      "full_name": "International Marketing",
+      "module_code": "IOM303",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM303.json"
+    },
+    {
+      "full_name": "Critical Issues in Marketing",
+      "module_code": "IOM304",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM304.json"
+    },
+    {
+      "full_name": "Relationship Marketing",
+      "module_code": "IOM305",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM305.json"
+    },
+    {
+      "full_name": "Marketing Strategy",
+      "module_code": "IOM306",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM306.json"
+    },
+    {
+      "full_name": "Corporate Communication",
+      "module_code": "IOM307",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM307.json"
+    },
+    {
+      "full_name": "Branding",
+      "module_code": "IOM311",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM311.json"
+    },
+    {
+      "full_name": "Data Visualization",
+      "module_code": "IOM312",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM312.json"
+    },
+    {
+      "full_name": "Marketing Intelligence and Applications",
+      "module_code": "IOM313",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM313.json"
+    },
+    {
+      "full_name": "Big Data Analytics in Business",
+      "module_code": "IOM314",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM314.json"
+    },
+    {
+      "full_name": "Contemporary Social Commerce",
+      "module_code": "IOM315",
+      "module_level": "Level 3",
+      "path": "IOM|IOM -/IOM315.json"
+    },
+    {
+      "full_name": "Marketing Management",
+      "module_code": "IOM402",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM402.json"
+    },
+    {
+      "full_name": "Operations and Supply Chain Management Strategy",
+      "module_code": "IOM403",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM403.json"
+    },
+    {
+      "full_name": "Strategic Operations Management",
+      "module_code": "IOM404",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM404.json"
+    },
+    {
+      "full_name": "Social Media Marketing",
+      "module_code": "IOM405",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM405.json"
+    },
+    {
+      "full_name": "Social Commerce",
+      "module_code": "IOM407",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM407.json"
+    },
+    {
+      "full_name": "International Marketing",
+      "module_code": "IOM408",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM408.json"
+    },
+    {
+      "full_name": "Supply Chain Operations Management",
+      "module_code": "IOM409",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM409.json"
+    },
+    {
+      "full_name": "Strategic Purchasing Management",
+      "module_code": "IOM410",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM410.json"
+    },
+    {
+      "full_name": "Logistics and Physical Distribution",
+      "module_code": "IOM411",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM411.json"
+    },
+    {
+      "full_name": "Theory and Practice of Lean Operations",
+      "module_code": "IOM412",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM412.json"
+    },
+    {
+      "full_name": "Contemporary Issues in the Ethics of Business Analytics",
+      "module_code": "IOM413",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM413.json"
+    },
+    {
+      "full_name": "Big Data-Applications in Business",
+      "module_code": "IOM414",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM414.json"
+    },
+    {
+      "full_name": "Supply Chain Management Dissertation",
+      "module_code": "IOM415",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM415.json"
+    },
+    {
+      "full_name": "Modelling and Simulation of Operations",
+      "module_code": "IOM416",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM416.json"
+    },
+    {
+      "full_name": "Fundamentals of Project Management",
+      "module_code": "IOM417",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM417.json"
+    },
+    {
+      "full_name": "Project Governance and Leadership",
+      "module_code": "IOM418",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM418.json"
+    },
+    {
+      "full_name": "Project Evaluation Management",
+      "module_code": "IOM419",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM419.json"
+    },
+    {
+      "full_name": "Project Stakeholder Management",
+      "module_code": "IOM420",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM420.json"
+    },
+    {
+      "full_name": "Dissertation / Capstone consultancy project",
+      "module_code": "IOM421",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM421.json"
+    },
+    {
+      "full_name": "Production Planning and Control",
+      "module_code": "IOM422",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM422.json"
+    },
+    {
+      "full_name": "Strategic Business Analysis",
+      "module_code": "IOM423",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM423.json"
+    },
+    {
+      "full_name": "Strategic Business Analysis",
+      "module_code": "IOM424",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM424.json"
+    },
+    {
+      "full_name": "Strategic Business Analysis",
+      "module_code": "IOM425",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM425.json"
+    },
+    {
+      "full_name": "Management of Change, Innovation and Entrepreneurship",
+      "module_code": "IOM426",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM426.json"
+    },
+    {
+      "full_name": "Operations Management and Strategy",
+      "module_code": "IOM428",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM428.json"
+    },
+    {
+      "full_name": "Digital Business Technology and Management",
+      "module_code": "IOM430",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM430.json"
+    },
+    {
+      "full_name": "Data Analytics and Business Strategy",
+      "module_code": "IOM435",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM435.json"
+    },
+    {
+      "full_name": "Academic Writing",
+      "module_code": "IOM438",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM438.json"
+    },
+    {
+      "full_name": "Business and Management as a Social Science",
+      "module_code": "IOM439",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM439.json"
+    },
+    {
+      "full_name": "Data Science for Supply Chain Management",
+      "module_code": "IOM440",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM440.json"
+    },
+    {
+      "full_name": "Advanced Research Methods",
+      "module_code": "IOM441",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM441.json"
+    },
+    {
+      "full_name": "Problem-Based Learning Basics",
+      "module_code": "IOM442",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM442.json"
+    },
+    {
+      "full_name": "Qualitative Methods",
+      "module_code": "IOM443",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM443.json"
+    },
+    {
+      "full_name": "Internship I: Problem Context Understanding",
+      "module_code": "IOM444",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM444.json"
+    },
+    {
+      "full_name": "Strategic Data Analytics for Decision Making",
+      "module_code": "IOM445",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM445.json"
+    },
+    {
+      "full_name": "Entrepreneurship, Innovation and Family Business",
+      "module_code": "IOM446",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM446.json"
+    },
+    {
+      "full_name": "Project Management Software Skills and PMP certification",
+      "module_code": "IOM447",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM447.json"
+    },
+    {
+      "full_name": "Defining and planning the problem",
+      "module_code": "IOM448",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM448.json"
+    },
+    {
+      "full_name": "Internship II: Solutions design and deployment",
+      "module_code": "IOM449",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM449.json"
+    },
+    {
+      "full_name": "Project output evaluation and reflection",
+      "module_code": "IOM450",
+      "module_level": "Level 4",
+      "path": "IOM|IOM -/IOM450.json"
     },
     {
       "full_name": "Introduction to AIoT and the Internet of Intelligence",
@@ -19298,6 +19975,354 @@
       "module_code": "SMO430",
       "module_level": "Level 4",
       "path": "SMO|SMO - Strategic Management and Organizations/SMO430.json"
+    },
+    {
+      "full_name": "Communication Skills for Personal Success",
+      "module_code": "SMO001",
+      "module_level": "Level 0",
+      "path": "SMO|SMO -/SMO001.json"
+    },
+    {
+      "full_name": "The Business Ecosystem",
+      "module_code": "SMO003",
+      "module_level": "Level 0",
+      "path": "SMO|SMO -/SMO003.json"
+    },
+    {
+      "full_name": "Integrated Business Thinking",
+      "module_code": "SMO005",
+      "module_level": "Level 0",
+      "path": "SMO|SMO -/SMO005.json"
+    },
+    {
+      "full_name": "Trends in Management",
+      "module_code": "SMO008",
+      "module_level": "Level 0",
+      "path": "SMO|SMO -/SMO008.json"
+    },
+    {
+      "full_name": "Introduction to Human Resource Management",
+      "module_code": "SMO102",
+      "module_level": "Level 1",
+      "path": "SMO|SMO -/SMO102.json"
+    },
+    {
+      "full_name": "Introduction to Organisation and Management",
+      "module_code": "SMO103",
+      "module_level": "Level 1",
+      "path": "SMO|SMO -/SMO103.json"
+    },
+    {
+      "full_name": "Introduction to International Business and Management",
+      "module_code": "SMO104",
+      "module_level": "Level 1",
+      "path": "SMO|SMO -/SMO104.json"
+    },
+    {
+      "full_name": "Managing Across Borders",
+      "module_code": "SMO105",
+      "module_level": "Level 1",
+      "path": "SMO|SMO -/SMO105.json"
+    },
+    {
+      "full_name": "The Entrepreneurial Journey: From Theory to Practice",
+      "module_code": "SMO106",
+      "module_level": "Level 1",
+      "path": "SMO|SMO -/SMO106.json"
+    },
+    {
+      "full_name": "Entrepreneurship: Interdisciplinary Practice in the Era of Glocalisation",
+      "module_code": "SMO108",
+      "module_level": "Level 1",
+      "path": "SMO|SMO -/SMO108.json"
+    },
+    {
+      "full_name": "Quantitative Research Methods in Management Research",
+      "module_code": "SMO111",
+      "module_level": "Level 1",
+      "path": "SMO|SMO -/SMO111.json"
+    },
+    {
+      "full_name": "Corporate Social Responsibility",
+      "module_code": "SMO201",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO201.json"
+    },
+    {
+      "full_name": "Performance Management",
+      "module_code": "SMO202",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO202.json"
+    },
+    {
+      "full_name": "People Resourcing",
+      "module_code": "SMO203",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO203.json"
+    },
+    {
+      "full_name": "International Business Law",
+      "module_code": "SMO204",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO204.json"
+    },
+    {
+      "full_name": "International Management",
+      "module_code": "SMO205",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO205.json"
+    },
+    {
+      "full_name": "International Employment Relations",
+      "module_code": "SMO206",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO206.json"
+    },
+    {
+      "full_name": "Business and Employment Law",
+      "module_code": "SMO207",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO207.json"
+    },
+    {
+      "full_name": "Entrepreneurship",
+      "module_code": "SMO208",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO208.json"
+    },
+    {
+      "full_name": "Learning, Training and Development",
+      "module_code": "SMO209",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO209.json"
+    },
+    {
+      "full_name": "Theory of the Firm",
+      "module_code": "SMO211",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO211.json"
+    },
+    {
+      "full_name": "Sustainable business transformation",
+      "module_code": "SMO212",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO212.json"
+    },
+    {
+      "full_name": "Introduction to Research Methodology",
+      "module_code": "SMO213",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO213.json"
+    },
+    {
+      "full_name": "Strategic and data-driven HRM",
+      "module_code": "SMO214",
+      "module_level": "Level 2",
+      "path": "SMO|SMO -/SMO214.json"
+    },
+    {
+      "full_name": "Employee Rewards",
+      "module_code": "SMO301",
+      "module_level": "Level 3",
+      "path": "SMO|SMO -/SMO301.json"
+    },
+    {
+      "full_name": "Organisational Change and Development",
+      "module_code": "SMO302",
+      "module_level": "Level 3",
+      "path": "SMO|SMO -/SMO302.json"
+    },
+    {
+      "full_name": "International Human Resource Management",
+      "module_code": "SMO303",
+      "module_level": "Level 3",
+      "path": "SMO|SMO -/SMO303.json"
+    },
+    {
+      "full_name": "Diversity in Organisations",
+      "module_code": "SMO304",
+      "module_level": "Level 3",
+      "path": "SMO|SMO -/SMO304.json"
+    },
+    {
+      "full_name": "Business in the Asia - Pacific Region",
+      "module_code": "SMO305",
+      "module_level": "Level 3",
+      "path": "SMO|SMO -/SMO305.json"
+    },
+    {
+      "full_name": "Business Strategy",
+      "module_code": "SMO306",
+      "module_level": "Level 3",
+      "path": "SMO|SMO -/SMO306.json"
+    },
+    {
+      "full_name": "People and Workforce Analytics",
+      "module_code": "SMO307",
+      "module_level": "Level 3",
+      "path": "SMO|SMO -/SMO307.json"
+    },
+    {
+      "full_name": "Strategic Management and Business Policy",
+      "module_code": "SMO308",
+      "module_level": "Level 3",
+      "path": "SMO|SMO -/SMO308.json"
+    },
+    {
+      "full_name": "Psychological Approaches to Decision-Making",
+      "module_code": "SMO309",
+      "module_level": "Level 3",
+      "path": "SMO|SMO -/SMO309.json"
+    },
+    {
+      "full_name": "Data Visualization for Managers",
+      "module_code": "SMO310",
+      "module_level": "Level 3",
+      "path": "SMO|SMO -/SMO310.json"
+    },
+    {
+      "full_name": "International Business",
+      "module_code": "SMO401",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO401.json"
+    },
+    {
+      "full_name": "Business Leadership",
+      "module_code": "SMO402",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO402.json"
+    },
+    {
+      "full_name": "Strategic Organisational Design",
+      "module_code": "SMO403",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO403.json"
+    },
+    {
+      "full_name": "Management Dissertation",
+      "module_code": "SMO405",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO405.json"
+    },
+    {
+      "full_name": "The Organisation in the Strategic Context",
+      "module_code": "SMO407",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO407.json"
+    },
+    {
+      "full_name": "Organisational Behaviour and People Management",
+      "module_code": "SMO408",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO408.json"
+    },
+    {
+      "full_name": "Final Individual Project for IMBA",
+      "module_code": "SMO409",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO409.json"
+    },
+    {
+      "full_name": "Entrepreneurship and Business Creation",
+      "module_code": "SMO410",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO410.json"
+    },
+    {
+      "full_name": "Negotiating in International Environment",
+      "module_code": "SMO411",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO411.json"
+    },
+    {
+      "full_name": "Doing Business with Chinese Companies and Consumers",
+      "module_code": "SMO412",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO412.json"
+    },
+    {
+      "full_name": "Leading and Managing People",
+      "module_code": "SMO413",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO413.json"
+    },
+    {
+      "full_name": "Dissertation for MRes Management",
+      "module_code": "SMO416",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO416.json"
+    },
+    {
+      "full_name": "Sustainability Management",
+      "module_code": "SMO417",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO417.json"
+    },
+    {
+      "full_name": "Negotiation Skills for Managers",
+      "module_code": "SMO420",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO420.json"
+    },
+    {
+      "full_name": "Quantitative Methods",
+      "module_code": "SMO421",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO421.json"
+    },
+    {
+      "full_name": "Business Ethics and Responsibility",
+      "module_code": "SMO422",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO422.json"
+    },
+    {
+      "full_name": "Emotional Intelligence and Communication for Managers",
+      "module_code": "SMO423",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO423.json"
+    },
+    {
+      "full_name": "Sustainability, Innovation and Change",
+      "module_code": "SMO424",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO424.json"
+    },
+    {
+      "full_name": "People Resourcing",
+      "module_code": "SMO425",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO425.json"
+    },
+    {
+      "full_name": "Interaction With People In Contemporary Project",
+      "module_code": "SMO426",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO426.json"
+    },
+    {
+      "full_name": "Digital Transformation Management and Leadership",
+      "module_code": "SMO427",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO427.json"
+    },
+    {
+      "full_name": "Management Theory",
+      "module_code": "SMO428",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO428.json"
+    },
+    {
+      "full_name": "AI-Driven Sustainable Development",
+      "module_code": "SMO429",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO429.json"
+    },
+    {
+      "full_name": "Personal and Employability Skills",
+      "module_code": "SMO430",
+      "module_level": "Level 4",
+      "path": "SMO|SMO -/SMO430.json"
     },
     {
       "full_name": "Introduction to Python",
