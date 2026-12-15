@@ -3056,7 +3056,6 @@
     "UPD|UPD - Urban Planning and Design/UPD102.json",
     "UPD|UPD - Urban Planning and Design/UPD103.json",
     "UPD|UPD - Urban Planning and Design/UPD105.json",
-    "UPD|UPD - Urban Planning and Design/UPD106.json",
     "UPD|UPD - Urban Planning and Design/UPD109.json",
     "UPD|UPD - Urban Planning and Design/UPD202.json",
     "UPD|UPD - Urban Planning and Design/UPD203.json",
@@ -3078,7 +3077,7 @@
     "UPD|UPD - Urban Planning and Design/UPD410.json",
     "XPU|LIFE - XIPU AI general education"
   ],
-  "module_file_count": 2988,
+  "module_file_count": 2987,
   "modules": [
     {
       "full_name": "Trends in Contemporary Accounting",
@@ -20887,12 +20886,6 @@
       "module_code": "UPD105",
       "module_level": "Level 1",
       "path": "UPD|UPD - Urban Planning and Design/UPD105.json"
-    },
-    {
-      "full_name": "Issues and practice of planning in China II",
-      "module_code": "UPD106",
-      "module_level": "Level 1",
-      "path": "UPD|UPD - Urban Planning and Design/UPD106.json"
     },
     {
       "full_name": "History and Purpose of Planning",
