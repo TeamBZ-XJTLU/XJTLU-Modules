@@ -139,7 +139,6 @@
     "ARC|ARC - Architecture/ARC401.json",
     "ARC|ARC - Architecture/ARC402.json",
     "ARC|ARC - Architecture/ARC405.json",
-    "ARC|ARC - Architecture/ARC406.json",
     "ARC|ARC - Architecture/ARC409.json",
     "ARC|ARC - Architecture/ARC412.json",
     "ARC|ARC - Architecture/ARC413.json",
@@ -3077,7 +3076,7 @@
     "UPD|UPD - Urban Planning and Design/UPD410.json",
     "XPU|LIFE - XIPU AI general education"
   ],
-  "module_file_count": 2987,
+  "module_file_count": 2986,
   "modules": [
     {
       "full_name": "Trends in Contemporary Accounting",
@@ -3858,12 +3857,6 @@
       "module_code": "ARC405",
       "module_level": "Level 4",
       "path": "ARC|ARC - Architecture/ARC405.json"
-    },
-    {
-      "full_name": "Topics in Architectural History and Theory",
-      "module_code": "ARC406",
-      "module_level": "Level 4",
-      "path": "ARC|ARC - Architecture/ARC406.json"
     },
     {
       "full_name": "Design and Research Methods",
