@@ -1352,7 +1352,6 @@
     "INS|INS - International Studies/INS307.json",
     "INS|INS - International Studies/INS308.json",
     "INS|INS - International Studies/INS309.json",
-    "INS|INS - International Studies/INS310.json",
     "INS|INS - International Studies/INS311.json",
     "INS|INS - International Studies/INS401.json",
     "INS|INS - International Studies/INS402.json",
@@ -1397,7 +1396,6 @@
     "INS|INS -/INS307.json",
     "INS|INS -/INS308.json",
     "INS|INS -/INS309.json",
-    "INS|INS -/INS310.json",
     "INS|INS -/INS311.json",
     "INS|INS -/INS401.json",
     "INS|INS -/INS402.json",
@@ -3076,7 +3074,7 @@
     "UPD|UPD - Urban Planning and Design/UPD410.json",
     "XPU|LIFE - XIPU AI general education"
   ],
-  "module_file_count": 2986,
+  "module_file_count": 2984,
   "modules": [
     {
       "full_name": "Trends in Contemporary Accounting",
@@ -10915,12 +10913,6 @@
       "path": "INS|INS - International Studies/INS309.json"
     },
     {
-      "full_name": "Finding Solutions: Development Theory and Practice",
-      "module_code": "INS310",
-      "module_level": "Level 3",
-      "path": "INS|INS - International Studies/INS310.json"
-    },
-    {
       "full_name": "Economic Issues and Policies for Development",
       "module_code": "INS311",
       "module_level": "Level 3",
@@ -11183,12 +11175,6 @@
       "module_code": "INS309",
       "module_level": "Level 3",
       "path": "INS|INS -/INS309.json"
-    },
-    {
-      "full_name": "Finding Solutions: Development Theory and Practice",
-      "module_code": "INS310",
-      "module_level": "Level 3",
-      "path": "INS|INS -/INS310.json"
     },
     {
       "full_name": "Economic Issues and Policies for Development",
