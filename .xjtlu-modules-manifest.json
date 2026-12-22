@@ -1695,9 +1695,7 @@
     "LIT|ALS - Literature/LIT203.json",
     "LIT|ALS - Literature/LIT204.json",
     "LIT|ALS - Literature/LIT205.json",
-    "LIT|ALS - Literature/LIT207.json",
     "LIT|ALS - Literature/LIT209.json",
-    "LIT|ALS - Literature/LIT211.json",
     "LIT|ALS - Literature/LIT301.json",
     "LIT|ALS - Literature/LIT304.json",
     "LIT|ALS - Literature/LIT306.json",
@@ -3004,7 +3002,6 @@
     "TRI|ALS - Translation and Interpreting/TRI203.json",
     "TRI|ALS - Translation and Interpreting/TRI205.json",
     "TRI|ALS - Translation and Interpreting/TRI206.json",
-    "TRI|ALS - Translation and Interpreting/TRI207.json",
     "TRI|ALS - Translation and Interpreting/TRI208.json",
     "TRI|ALS - Translation and Interpreting/TRI209.json",
     "TRI|ALS - Translation and Interpreting/TRI210.json",
@@ -3031,7 +3028,6 @@
     "TRI|ALS -/TRI203.json",
     "TRI|ALS -/TRI205.json",
     "TRI|ALS -/TRI206.json",
-    "TRI|ALS -/TRI207.json",
     "TRI|ALS -/TRI208.json",
     "TRI|ALS -/TRI209.json",
     "TRI|ALS -/TRI210.json",
@@ -3074,7 +3070,7 @@
     "UPD|UPD - Urban Planning and Design/UPD410.json",
     "XPU|LIFE - XIPU AI general education"
   ],
-  "module_file_count": 2984,
+  "module_file_count": 2980,
   "modules": [
     {
       "full_name": "Trends in Contemporary Accounting",
@@ -12911,22 +12907,10 @@
       "path": "LIT|ALS - Literature/LIT205.json"
     },
     {
-      "full_name": "Modern British Fiction on Page and Screen",
-      "module_code": "LIT207",
-      "module_level": "Level 2",
-      "path": "LIT|ALS - Literature/LIT207.json"
-    },
-    {
       "full_name": "Contemporary Western Approaches to Literature",
       "module_code": "LIT209",
       "module_level": "Level 2",
       "path": "LIT|ALS - Literature/LIT209.json"
-    },
-    {
-      "full_name": "Romanticism: Nature, Mind, and Society (1780-1840)",
-      "module_code": "LIT211",
-      "module_level": "Level 2",
-      "path": "LIT|ALS - Literature/LIT211.json"
     },
     {
       "full_name": "Literature: Final Year Project",
@@ -20579,12 +20563,6 @@
       "path": "TRI|ALS - Translation and Interpreting/TRI206.json"
     },
     {
-      "full_name": "Translation and Culture",
-      "module_code": "TRI207",
-      "module_level": "Level 2",
-      "path": "TRI|ALS - Translation and Interpreting/TRI207.json"
-    },
-    {
       "full_name": "Translation and Journalism",
       "module_code": "TRI208",
       "module_level": "Level 2",
@@ -20739,12 +20717,6 @@
       "module_code": "TRI206",
       "module_level": "Level 2",
       "path": "TRI|ALS -/TRI206.json"
-    },
-    {
-      "full_name": "Translation and Culture",
-      "module_code": "TRI207",
-      "module_level": "Level 2",
-      "path": "TRI|ALS -/TRI207.json"
     },
     {
       "full_name": "Translation and Journalism",
